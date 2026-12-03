@@ -1,0 +1,9 @@
+Lahore,Karachi,1030
+Lahore,Islamabad,270
+Lahore,Skardu,520
+Karachi,Islamabad,1150
+Karachi,Multan,750
+Karachi,Quetta,590
+Islamabad,Peshawar,150
+Islamabad,Skardu,290
+Quetta,Gwadar,560
